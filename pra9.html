@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CSS3 Practical</title>
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap" rel="stylesheet">
+
+<!-- Font Awesome Icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+<style>
+/* General Styling */
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    background: #f4f4f4;
+}
+
+/* Header */
+header {
+    background: #333;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Navigation */
+nav {
+    display: flex;
+    justify-content: center;
+    background: #555;
+}
+
+nav a {
+    color: white;
+    padding: 14px 20px;
+    text-decoration: none;
+}
+
+nav a:hover {
+    background: #222;
+}
+
+/* Multiple Columns Section */
+.columns {
+    padding: 20px;
+    column-count: 3;
+    column-gap: 20px;
+    column-rule: 2px solid gray;
+}
+
+/* Cards */
+.card {
+    background: white;
+    margin: 10px;
+    padding: 20px;
+    border-radius: 10px;
+    transition: transform 0.5s;
+}
+
+/* Transform Effect */
+.card:hover {
+    transform: scale(1.1) rotate(2deg);
+}
+
+/* Icon Styling */
+.icon {
+    font-size: 40px;
+    color: #ff5722;
+}
+
+/* Animation */
+.animated-box {
+    width: 100px;
+    height: 100px;
+    background: blue;
+    margin: 30px auto;
+    animation: moveBox 3s infinite alternate;
+}
+
+/* Keyframes */
+@keyframes moveBox {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(200px); }
+}
+
+/* Responsive Design */
+@media screen and (max-width: 768px) {
+    .columns {
+        column-count: 1;
+    }
+
+    nav {
+        flex-direction: column;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Responsive CSS3 Webpage</h1>
+    <p>Using Columns, Fonts, Icons, Animations & Transformations</p>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#">About</a>
+    <a href="#">Services</a>
+    <a href="#">Contact</a>
+</nav>
+
+<section class="columns">
+
+    <div class="card">
+        <i class="fa fa-laptop icon"></i>
+        <h3>Web Design</h3>
+        <p>Learn responsive design using CSS3 features like media queries and flexible layouts.</p>
+    </div>
+
+    <div class="card">
+        <i class="fa fa-code icon"></i>
+        <h3>Development</h3>
+        <p>Use modern CSS3 techniques like transforms, animations, and transitions.</p>
+    </div>
+
+    <div class="card">
+        <i class="fa fa-mobile icon"></i>
+        <h3>Mobile Friendly</h3>
+        <p>Create layouts that adapt to different screen sizes using media queries.</p>
+    </div>
+
+</section>
+
+<!-- Animation Box -->
+<div class="animated-box"></div>
+
+</body>
+</html>
